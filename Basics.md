@@ -1,4 +1,3 @@
-## Basics
 These tutorials provide an introduction to working with Unity.
 
 This series has been upgraded to Unity 2020 on 18 May 2021.
